@@ -1,0 +1,46 @@
+# Datasets (too large for GitHub)
+datasets/
+*.zip
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Results and logs
+results/
+logs/
+*.log
+*.out
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/
+tmp/
